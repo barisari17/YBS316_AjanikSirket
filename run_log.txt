@@ -1,0 +1,8 @@
+Run Timestamp: 2026-12-20 12:30:00
+=== KoltukAdalet Inc. CRISIS SESSION ===
+Scenario: 1,800 single tickets, 4,200 req/s, 190 bot-suspected accounts, 450 absent season-ticket holders, 4x scalping listings.
+[Queue & Bot Analyst | DataBot] -> NET SEAT POOL, BOT / TRAFFIC RISK, QUOTA RECOMMENDATION completed.
+[Compliance Specialist | ShieldLegal] -> Price cap and anti-scalping enforcement applied.
+[Stadium Ops Lead | GateLead] -> Block balance and QR/turnstile verification scheduled.
+[Fan Relations | FanVoice] -> Messages drafted for season-ticket holders and waiting fans.
+[CEO | ExecCore] -> Final decision package issued.
